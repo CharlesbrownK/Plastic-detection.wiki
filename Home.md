@@ -59,5 +59,5 @@ print(data)
  Open command prompt same dir as previous one and type as below:
 (you can change epochs value)
 ```
-> !python train.py --img 416 --batch 16 --epochs 300 --data ./dataset/data.yaml --cfg .yolov5/models/yolov5n.yaml --weights yolov5n.pt --name plastic_yolov5n_results
+> python train.py --img 416 --batch 16 --epochs 300 --data ./dataset/data.yaml --cfg .yolov5/models/yolov5n.yaml --weights yolov5n.pt --name plastic_yolov5n_results
 ```
